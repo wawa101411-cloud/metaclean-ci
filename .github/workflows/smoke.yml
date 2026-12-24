@@ -1,11 +1,7 @@
-name: smoke
-on:
-  push:
-    branches: [main]
-  workflow_dispatch:
+name: t
+on: push
 jobs:
-  smoke:
+  t:
     runs-on: ubuntu-latest
     steps:
-      - run: echo "actions ok"
-      - run: curl -sS -H "Title: smoke ok" -d "$GITHUB_REPOSITORY $GITHUB_RUN_ID" https://ntfy.sh/metaclean-build-7h2k9x >/dev/null || true
+      - run: echo hi
